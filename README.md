@@ -74,7 +74,7 @@ Na página de criação de conta, o sistema não realiza a validação para veri
 2. Aperte no botão “Criar Conta”
 3. Preencha os campos e crie uma conta
 4. Volte para a página de “Crie sua conta”
-5. Faça um novo cadastro com o mesmo email
+5. Faça um novo cadastro com o mesmo email criado no passo 3
 6. Observe que uma nova conta foi registrada com o mesmo email
 
 ### Resultado Atual
